@@ -143,3 +143,37 @@
 
 
 
+// 8-masala
+
+// function bbs(str) {
+// let count = 0
+
+
+// for (let i = str.length - 1; i >= 0; i--) {
+//     if(str[i] !== " ") {
+//         count += str[i].length
+//     } else if(count > 0) {
+//         break
+//     }
+// }
+// return count
+// }
+
+// console.log(bbs("   fly  me  to   the  moons   "));
+
+
+
+// 9-masala
+
+// function mms(str) {
+// let result = ""
+
+// for (let i = 0; i < str.length; i++) {
+//     if(str[i] !== " ") {
+//         result += str[i]
+//     } 
+// }
+// return result
+// }
+
+// console.log(mms("osmondagi bolalar"));

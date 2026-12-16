@@ -7,7 +7,7 @@
 // 2-usul funksiyali
 // function Summ(arr, arr1) {
 //     let abs = arr.concat(arr1)
-    
+
 //     for (let i = 0; i < abs.length - 1; i++) {
 //         for (let j = 0; j < abs.length - 1; j++) {
 //             if(abs[j] > abs[j + 1]) {
@@ -17,7 +17,7 @@
 //             }
 //         }
 //     }
-    // 2-usulga tegishli faqat return qismi
+// 2-usulga tegishli faqat return qismi
 //   return abs
 // }
 
@@ -99,15 +99,47 @@
 // 6-masala
 
 // function encrypt(str) {
-
+//     let result = ""
 //     let characters = {
 //         a: "0",
-//         u: "3"                
+//         u: "3"
 //     }
 
-//     for (let i = str.length - 1; i <= 0; i--) {
-        
+//     for (let i = str.length - 1; i >= 0; i--) {
+//         if (characters[str[i]]) {
+//             result += characters[str[i]]
+//         } else {
+//             result += str[i]
+//         }
 //     }
+//     return (result + "aca")
 // }
 
 // console.log(encrypt("banana"));
+// console.log(encrypt("karaca"));
+// console.log(encrypt("burak"));
+// console.log(encrypt("alpaca"));
+
+
+
+// 7-masala
+
+// function lets(haystack, needle) {
+// let result = ""
+
+// for (let i = 0; i < haystack.length; i++) {
+//     if(!haystack.includes(needle)) {
+//         result = "-1"
+//     } else {
+//         result = "0"
+//     }
+// }
+// return result
+// }
+
+// console.log(lets("know", "nows"));
+// console.log(lets("sadbutsad", "sad"));
+// console.log(lets("hello", "lo"));
+
+
+
